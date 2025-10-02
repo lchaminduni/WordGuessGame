@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">WordGame</string>
+    <string name="player">Player: -</string>
+    <string name="score">Score: 100</string>
+    <string name="attempts_left">Attempts left: 10</string>
+    <string name="timer">Time: 00:00</string>
+    <string name="masked_word">_ _ _ _</string>
+    <string name="hint_guess">Type your guess (word)</string>
+    <string name="submit_guess">Submit Guess</string>
+    <string name="hint_letter">Letter</string>
+    <string name="check_letter">Check Letter (-5pts)</string>
+    <string name="reveal_length">Reveal length (-5pts)</string>
+    <string name="get_tip">Get Tip (after 5 wrong attempts) (-5pts)</string>
+    <string name="new_word">New Word / Restart</string>
+    <string name="back_home">Back to Home</string>
+</resources>

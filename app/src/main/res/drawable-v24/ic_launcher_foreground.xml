@@ -1,0 +1,72 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Group to center the three 30x30 tiles horizontally and vertically.
+         Total area used is 90dp wide, centered with a 9dp margin on each side (X=9)
+         and a 39dp margin on top/bottom (Y=39). -->
+    <group android:translateY="39" android:translateX="9">
+
+        <!-- TILE 1: LETTER 'M' (X=0 to X=30) -->
+        <!-- Colorful Border (Red/Orange) -->
+        <path
+            android:fillColor="#FF5722"
+            android:pathData="M2,2h26v26h-26z" />
+        <!-- Colorful Border (Teal/Green) -->
+        <path
+            android:fillColor="#1DE9B6"
+            android:pathData="M0,0h26v26h-26z" />
+        <!-- Inner Tile Background (Blue) -->
+        <path
+            android:fillColor="#0D47A1"
+            android:pathData="M3,3h24v24h-24z" />
+        <!-- Letter 'M' (White, filled path) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M6,23L6,7L15,15L24,7L24,23L20,23L20,10L15,15L10,10L10,23 Z" />
+
+        <!-- TILE 2: LETTER 'A' (X=30 to X=60) -->
+        <group android:translateX="30">
+            <!-- Colorful Border (Red/Orange) -->
+            <path
+                android:fillColor="#FF5722"
+                android:pathData="M2,2h26v26h-26z" />
+            <!-- Colorful Border (Teal/Green) -->
+            <path
+                android:fillColor="#1DE9B6"
+                android:pathData="M0,0h26v26h-26z" />
+            <!-- Inner Tile Background (Blue) -->
+            <path
+                android:fillColor="#0D47A1"
+                android:pathData="M3,3h24v24h-24z" />
+            <!-- Letter 'A' (White, filled path) -->
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M15,7L23,23L20,23L19,20L11,20L10,23L7,23 Z M12,17 L18,17 L15,11 Z"
+                android:fillType="nonZero" />
+        </group>
+
+        <group android:translateX="60">
+            <!-- Colorful Border (Red/Orange) -->
+            <path
+                android:fillColor="#FF5722"
+                android:pathData="M2,2h26v26h-26z" />
+            <!-- Colorful Border (Teal/Green) -->
+            <path
+                android:fillColor="#1DE9B6"
+                android:pathData="M0,0h26v26h-26z" />
+            <!-- Inner Tile Background (Blue) -->
+            <path
+                android:fillColor="#0D47A1"
+                android:pathData="M3,3h24v24h-24z" />
+            <!-- Letter 'D' (White, filled path, now a bold block letter) -->
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M6,7 L6,23 L15,23 L15,7 L6,7 Z M19,7 L19,23 L21,23 L21,7 L19,7 Z M15,7 L19,7 L19,10 L15,10 Z M15,20 L19,20 L19,23 L15,23 Z"
+                android:fillType="nonZero" />
+        </group>
+
+    </group>
+</vector>
